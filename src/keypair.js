@@ -10,9 +10,10 @@ function generateKeypair() {
 }
 
 function getKeypairFromEnv() {
-    const keypair = getKeypairFromEnvironment("SecretKey");
+    const keypair = getKeypairFromEnvironment("SECRET_KEY");
 
     console.log(`The public key is: `, keypair.publicKey.toBase58());
     console.log(`The secret key is: `, keypair.secretKey);
 }
 
+getKeypairFromEnv();
