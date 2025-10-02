@@ -17,4 +17,4 @@ const signature = await sendAndConfirmTransaction(connection, transaction, [keyp
 
 await airdropIfRequired(connection, keypair.publicKey, 5 * LAMPORTS_PER_SOL, .5 * LAMPORTS_PER_SOL);
 
-console.log(`signature: ${signature}`)
+console.log(`signature: ${signature}`);
